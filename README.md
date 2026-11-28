@@ -38,7 +38,6 @@ BIO2105-Regression-Analysis/
    ```bash
    git clone https://github.com/wishelanthony-dev/BIO2105-Regression-Analysis.git
    ```
-   ```
 3. Open `BIO2105_Regression_Analysis.Rmd` in RStudio.
 4. Click **Knit** (to HTML or PDF) to regenerate the full report. Knitting to PDF requires a LaTeX installation (for example, `tinytex::install_tinytex()`).
 5. Alternatively, run the script directly:
